@@ -1,0 +1,67 @@
+# ========================
+# Java / Maven
+# ========================
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven build artifacts
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# Logs
+*.log
+hs_err_pid*
+replay_pid*
+
+# IDE specific
+*.iml
+.idea/
+*.ipr
+*.iws
+.vscode/
+.project
+.classpath
+.settings/
+bin/
+out/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# ========================
+# Terraform
+# ========================
+# Local state
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+
+# Ignore Terraform’s .terraform working directory
+.terraform/
+.terraform.lock.hcl
+
+# Local override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Plan files
+*.tfplan
+
+# ========================
+# AWS Lambda build artifacts
+# ========================
+infra/build/
+*.zip
+
+# ========================
+# Other
+# ==============
